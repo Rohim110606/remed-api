@@ -1,0 +1,34 @@
+{
+  "id": 7,
+  "pasien_id": 2,
+  "dokter_id": 1,
+  "nama_pasien": "Siti Rahma",
+  "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+  "tanggal_kunjungan": "2026-12-02",
+  "keluhan": "Kontrol diabetes keluarga, gula darah naik",
+  "diagnosa": "Prediabetes",
+  "kode_icd10": "R73.03",
+  "penyakit": {
+    "nama": "Prediabetes",
+    "kategori": "Metabolik / Endokrin",
+    "deskripsi": "Kadar gula di atas normal tapi belum diabetes.",
+    "penyebab": "Resistensi insulin awal, gaya hidup.",
+    "gejala": [
+      "Sering tidak bergejala",
+      "Mudah lelah"
+    ],
+    "komplikasi": "Berkembang menjadi Diabetes Tipe 2."
+  },
+  "tanda_vital": {
+    "tekanan_darah": "125/82 mmHg",
+    "suhu": "36.6 C",
+    "nadi": "84 x/menit",
+    "berat_badan": "58 kg",
+    "tinggi_badan": "160 cm",
+    "gula_darah": "126 mg/dL"
+  },
+  "tindakan": "HbA1c, konseling gizi",
+  "resep": [],
+  "catatan_dokter": "Diet & olahraga, cek ulang 3 bulan.",
+  "status": "Selesai"
+}

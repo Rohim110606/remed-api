@@ -1,0 +1,41 @@
+{
+  "id": 8,
+  "pasien_id": 1,
+  "dokter_id": 1,
+  "nama_pasien": "Abdur Rohim",
+  "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+  "tanggal_kunjungan": "2026-12-08",
+  "keluhan": "Kontrol rutin diabetes, gula membaik",
+  "diagnosa": "Diabetes Melitus Tipe 2 - Terkontrol",
+  "kode_icd10": "E11",
+  "penyakit": {
+    "nama": "Diabetes Melitus Tipe 2",
+    "kategori": "Metabolik / Endokrin",
+    "deskripsi": "Kondisi kronis ketika tubuh tidak dapat menggunakan insulin secara efektif.",
+    "penyebab": "Resistensi insulin, pola makan, genetik.",
+    "gejala": [
+      "Sering haus",
+      "Sering buang air kecil"
+    ],
+    "komplikasi": "Kerusakan ginjal, gangguan penglihatan, penyakit jantung bila tidak terkontrol."
+  },
+  "tanda_vital": {
+    "tekanan_darah": "128/82 mmHg",
+    "suhu": "36.6 C",
+    "nadi": "80 x/menit",
+    "berat_badan": "76 kg",
+    "tinggi_badan": "170 cm",
+    "gula_darah": "142 mg/dL"
+  },
+  "tindakan": "Pemeriksaan gula darah, evaluasi terapi",
+  "resep": [
+    {
+      "nama_obat": "Metformin 500 mg",
+      "dosis": "2x1",
+      "aturan": "Sesudah makan",
+      "jumlah": "60 tablet"
+    }
+  ],
+  "catatan_dokter": "Teruskan terapi, kontrol 1 bulan lagi.",
+  "status": "Selesai"
+}

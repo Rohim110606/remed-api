@@ -1,0 +1,42 @@
+{
+  "id": 3,
+  "pasien_id": 2,
+  "dokter_id": 1,
+  "nama_pasien": "Siti Rahma",
+  "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+  "tanggal_kunjungan": "2026-11-12",
+  "keluhan": "Demam 3 hari, batuk berdahak",
+  "diagnosa": "Bronkitis Akut",
+  "kode_icd10": "J20",
+  "penyakit": {
+    "nama": "Bronkitis Akut",
+    "kategori": "Pernapasan",
+    "deskripsi": "Peradangan saluran bronkus akut, umumnya akibat infeksi virus.",
+    "penyebab": "Infeksi virus/bakteri, paparan asap.",
+    "gejala": [
+      "Batuk berdahak",
+      "Demam",
+      "Sesak ringan"
+    ],
+    "komplikasi": "Pneumonia bila memburuk."
+  },
+  "tanda_vital": {
+    "tekanan_darah": "120/80 mmHg",
+    "suhu": "38.2 C",
+    "nadi": "90 x/menit",
+    "berat_badan": "55 kg",
+    "tinggi_badan": "160 cm",
+    "gula_darah": "98 mg/dL"
+  },
+  "tindakan": "Pemeriksaan fisik paru, foto thorax bila perlu",
+  "resep": [
+    {
+      "nama_obat": "Ambroxol 30 mg",
+      "dosis": "3x1",
+      "aturan": "Sesudah makan",
+      "jumlah": "15 tablet"
+    }
+  ],
+  "catatan_dokter": "Istirahat cukup, banyak minum air hangat.",
+  "status": "Selesai"
+}

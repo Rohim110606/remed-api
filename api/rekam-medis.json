@@ -1,0 +1,323 @@
+[
+  {
+    "id": 1,
+    "pasien_id": 1,
+    "dokter_id": 1,
+    "nama_pasien": "Abdur Rohim",
+    "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+    "tanggal_kunjungan": "2026-11-10",
+    "keluhan": "Sering haus, sering buang air kecil, mudah lelah sejak 2 bulan",
+    "diagnosa": "Diabetes Melitus Tipe 2",
+    "kode_icd10": "E11",
+    "penyakit": {
+      "nama": "Diabetes Melitus Tipe 2",
+      "kategori": "Metabolik / Endokrin",
+      "deskripsi": "Kondisi kronis ketika tubuh tidak dapat menggunakan insulin secara efektif sehingga kadar gula darah meningkat.",
+      "penyebab": "Resistensi insulin, pola makan tinggi gula, kurang aktivitas fisik, faktor genetik.",
+      "gejala": [
+        "Sering haus",
+        "Sering buang air kecil",
+        "Mudah lelah",
+        "Berat badan turun tanpa sebab"
+      ],
+      "komplikasi": "Kerusakan ginjal, gangguan penglihatan, penyakit jantung bila tidak terkontrol."
+    },
+    "tanda_vital": {
+      "tekanan_darah": "130/85 mmHg",
+      "suhu": "36.7 C",
+      "nadi": "82 x/menit",
+      "berat_badan": "78 kg",
+      "tinggi_badan": "170 cm",
+      "gula_darah": "214 mg/dL"
+    },
+    "tindakan": "Pemeriksaan gula darah puasa & HbA1c, edukasi diet rendah gula",
+    "resep": [
+      {
+        "nama_obat": "Metformin 500 mg",
+        "dosis": "2x1",
+        "aturan": "Sesudah makan",
+        "jumlah": "60 tablet"
+      }
+    ],
+    "catatan_dokter": "Kontrol 1 bulan lagi, pantau gula darah mandiri 2x seminggu.",
+    "status": "Selesai"
+  },
+  {
+    "id": 2,
+    "pasien_id": 1,
+    "dokter_id": 2,
+    "nama_pasien": "Abdur Rohim",
+    "nama_dokter": "dr. Budi Santoso, Sp.JP",
+    "tanggal_kunjungan": "2026-11-24",
+    "keluhan": "Nyeri dada ringan saat aktivitas, sesak",
+    "diagnosa": "Hipertensi Grade 1",
+    "kode_icd10": "I10",
+    "penyakit": {
+      "nama": "Hipertensi",
+      "kategori": "Kardiovaskular",
+      "deskripsi": "Tekanan darah tinggi persisten >=140/90 mmHg.",
+      "penyebab": "Garam berlebih, stres, obesitas, genetik.",
+      "gejala": [
+        "Sakit kepala",
+        "Pusing",
+        "Sesak napas"
+      ],
+      "komplikasi": "Stroke, gagal jantung, gagal ginjal."
+    },
+    "tanda_vital": {
+      "tekanan_darah": "145/92 mmHg",
+      "suhu": "36.5 C",
+      "nadi": "88 x/menit",
+      "berat_badan": "78 kg",
+      "tinggi_badan": "170 cm",
+      "gula_darah": "180 mg/dL"
+    },
+    "tindakan": "EKG, pemeriksaan tekanan darah serial",
+    "resep": [
+      {
+        "nama_obat": "Amlodipine 5 mg",
+        "dosis": "1x1",
+        "aturan": "Pagi hari",
+        "jumlah": "30 tablet"
+      }
+    ],
+    "catatan_dokter": "Kurangi garam, olahraga 30 menit/hari.",
+    "status": "Selesai"
+  },
+  {
+    "id": 3,
+    "pasien_id": 2,
+    "dokter_id": 1,
+    "nama_pasien": "Siti Rahma",
+    "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+    "tanggal_kunjungan": "2026-11-12",
+    "keluhan": "Demam 3 hari, batuk berdahak",
+    "diagnosa": "Bronkitis Akut",
+    "kode_icd10": "J20",
+    "penyakit": {
+      "nama": "Bronkitis Akut",
+      "kategori": "Pernapasan",
+      "deskripsi": "Peradangan saluran bronkus akut, umumnya akibat infeksi virus.",
+      "penyebab": "Infeksi virus/bakteri, paparan asap.",
+      "gejala": [
+        "Batuk berdahak",
+        "Demam",
+        "Sesak ringan"
+      ],
+      "komplikasi": "Pneumonia bila memburuk."
+    },
+    "tanda_vital": {
+      "tekanan_darah": "120/80 mmHg",
+      "suhu": "38.2 C",
+      "nadi": "90 x/menit",
+      "berat_badan": "55 kg",
+      "tinggi_badan": "160 cm",
+      "gula_darah": "98 mg/dL"
+    },
+    "tindakan": "Pemeriksaan fisik paru, foto thorax bila perlu",
+    "resep": [
+      {
+        "nama_obat": "Ambroxol 30 mg",
+        "dosis": "3x1",
+        "aturan": "Sesudah makan",
+        "jumlah": "15 tablet"
+      }
+    ],
+    "catatan_dokter": "Istirahat cukup, banyak minum air hangat.",
+    "status": "Selesai"
+  },
+  {
+    "id": 4,
+    "pasien_id": 3,
+    "dokter_id": 2,
+    "nama_pasien": "Andi Pratama",
+    "nama_dokter": "dr. Budi Santoso, Sp.JP",
+    "tanggal_kunjungan": "2026-11-15",
+    "keluhan": "Jantung berdebar setelah olahraga",
+    "diagnosa": "Aritmia - perlu observasi lanjut",
+    "kode_icd10": "I49",
+    "penyakit": {
+      "nama": "Aritmia",
+      "kategori": "Kardiovaskular",
+      "deskripsi": "Gangguan irama jantung, detak terlalu cepat/lambat/tidak teratur.",
+      "penyebab": "Gangguan listrik jantung, kafein, stres, penyakit jantung.",
+      "gejala": [
+        "Berdebar",
+        "Pusing",
+        "Mudah lelah"
+      ],
+      "komplikasi": "Sinkop, gagal jantung."
+    },
+    "tanda_vital": {
+      "tekanan_darah": "118/76 mmHg",
+      "suhu": "36.6 C",
+      "nadi": "105 x/menit",
+      "berat_badan": "70 kg",
+      "tinggi_badan": "172 cm",
+      "gula_darah": "101 mg/dL"
+    },
+    "tindakan": "EKG, Holter monitoring 24 jam",
+    "resep": [],
+    "catatan_dokter": "Hindari kafein & olahraga berat sementara.",
+    "status": "Dalam Pemantauan"
+  },
+  {
+    "id": 5,
+    "pasien_id": 4,
+    "dokter_id": 3,
+    "nama_pasien": "Dewi Lestari",
+    "nama_dokter": "dr. Maya Putri, Sp.A",
+    "tanggal_kunjungan": "2026-11-18",
+    "keluhan": "Sesak napas kambuh saat udara dingin",
+    "diagnosa": "Asma Bronkial",
+    "kode_icd10": "J45",
+    "penyakit": {
+      "nama": "Asma Bronkial",
+      "kategori": "Pernapasan",
+      "deskripsi": "Penyakit inflamasi kronis saluran napas yang menyebabkan penyempitan reversibel.",
+      "penyebab": "Alergen, udara dingin, infeksi virus.",
+      "gejala": [
+        "Sesak",
+        "Mengi",
+        "Batuk malam hari"
+      ],
+      "komplikasi": "Serangan asma berat (status asmatikus)."
+    },
+    "tanda_vital": {
+      "tekanan_darah": "110/70 mmHg",
+      "suhu": "36.8 C",
+      "nadi": "86 x/menit",
+      "berat_badan": "52 kg",
+      "tinggi_badan": "158 cm",
+      "gula_darah": "95 mg/dL"
+    },
+    "tindakan": "Spirometri, nebulizer",
+    "resep": [
+      {
+        "nama_obat": "Salbutamol Inhaler 100 mcg",
+        "dosis": "2 semprot bila sesak",
+        "aturan": "Saat serangan",
+        "jumlah": "1 inhaler"
+      }
+    ],
+    "catatan_dokter": "Selalu bawa inhaler, hindari pemicu.",
+    "status": "Selesai"
+  },
+  {
+    "id": 6,
+    "pasien_id": 5,
+    "dokter_id": 1,
+    "nama_pasien": "Rizki Ramadhan",
+    "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+    "tanggal_kunjungan": "2026-11-20",
+    "keluhan": "Nyeri ulu hati, mual setelah makan pedas",
+    "diagnosa": "Gastritis Akut",
+    "kode_icd10": "K29",
+    "penyakit": {
+      "nama": "Gastritis Akut",
+      "kategori": "Pencernaan",
+      "deskripsi": "Peradangan akut lapisan lambung.",
+      "penyebab": "Makanan pedas/asam, OAINS, stres, H. pylori.",
+      "gejala": [
+        "Nyeri ulu hati",
+        "Mual",
+        "Kembung"
+      ],
+      "komplikasi": "Ulkus lambung bila berulang."
+    },
+    "tanda_vital": {
+      "tekanan_darah": "122/78 mmHg",
+      "suhu": "36.9 C",
+      "nadi": "80 x/menit",
+      "berat_badan": "65 kg",
+      "tinggi_badan": "168 cm",
+      "gula_darah": "99 mg/dL"
+    },
+    "tindakan": "Pemeriksaan fisik abdomen, edukasi pola makan",
+    "resep": [
+      {
+        "nama_obat": "Omeprazole 20 mg",
+        "dosis": "1x1",
+        "aturan": "Sebelum makan pagi",
+        "jumlah": "14 kapsul"
+      }
+    ],
+    "catatan_dokter": "Makan teratur porsi kecil, hindari pedas & kopi.",
+    "status": "Selesai"
+  },
+  {
+    "id": 7,
+    "pasien_id": 2,
+    "dokter_id": 1,
+    "nama_pasien": "Siti Rahma",
+    "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+    "tanggal_kunjungan": "2026-12-02",
+    "keluhan": "Kontrol diabetes keluarga, gula darah naik",
+    "diagnosa": "Prediabetes",
+    "kode_icd10": "R73.03",
+    "penyakit": {
+      "nama": "Prediabetes",
+      "kategori": "Metabolik / Endokrin",
+      "deskripsi": "Kadar gula di atas normal tapi belum diabetes.",
+      "penyebab": "Resistensi insulin awal, gaya hidup.",
+      "gejala": [
+        "Sering tidak bergejala",
+        "Mudah lelah"
+      ],
+      "komplikasi": "Berkembang menjadi Diabetes Tipe 2."
+    },
+    "tanda_vital": {
+      "tekanan_darah": "125/82 mmHg",
+      "suhu": "36.6 C",
+      "nadi": "84 x/menit",
+      "berat_badan": "58 kg",
+      "tinggi_badan": "160 cm",
+      "gula_darah": "126 mg/dL"
+    },
+    "tindakan": "HbA1c, konseling gizi",
+    "resep": [],
+    "catatan_dokter": "Diet & olahraga, cek ulang 3 bulan.",
+    "status": "Selesai"
+  },
+  {
+    "id": 8,
+    "pasien_id": 1,
+    "dokter_id": 1,
+    "nama_pasien": "Abdur Rohim",
+    "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+    "tanggal_kunjungan": "2026-12-08",
+    "keluhan": "Kontrol rutin diabetes, gula membaik",
+    "diagnosa": "Diabetes Melitus Tipe 2 - Terkontrol",
+    "kode_icd10": "E11",
+    "penyakit": {
+      "nama": "Diabetes Melitus Tipe 2",
+      "kategori": "Metabolik / Endokrin",
+      "deskripsi": "Kondisi kronis ketika tubuh tidak dapat menggunakan insulin secara efektif.",
+      "penyebab": "Resistensi insulin, pola makan, genetik.",
+      "gejala": [
+        "Sering haus",
+        "Sering buang air kecil"
+      ],
+      "komplikasi": "Kerusakan ginjal, gangguan penglihatan, penyakit jantung bila tidak terkontrol."
+    },
+    "tanda_vital": {
+      "tekanan_darah": "128/82 mmHg",
+      "suhu": "36.6 C",
+      "nadi": "80 x/menit",
+      "berat_badan": "76 kg",
+      "tinggi_badan": "170 cm",
+      "gula_darah": "142 mg/dL"
+    },
+    "tindakan": "Pemeriksaan gula darah, evaluasi terapi",
+    "resep": [
+      {
+        "nama_obat": "Metformin 500 mg",
+        "dosis": "2x1",
+        "aturan": "Sesudah makan",
+        "jumlah": "60 tablet"
+      }
+    ],
+    "catatan_dokter": "Teruskan terapi, kontrol 1 bulan lagi.",
+    "status": "Selesai"
+  }
+]

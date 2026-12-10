@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "pasien_id": 3,
+  "dokter_id": 2,
+  "nama_pasien": "Andi Pratama",
+  "nama_dokter": "dr. Budi Santoso, Sp.JP",
+  "tanggal_kunjungan": "2026-11-15",
+  "keluhan": "Jantung berdebar setelah olahraga",
+  "diagnosa": "Aritmia - perlu observasi lanjut",
+  "kode_icd10": "I49",
+  "penyakit": {
+    "nama": "Aritmia",
+    "kategori": "Kardiovaskular",
+    "deskripsi": "Gangguan irama jantung, detak terlalu cepat/lambat/tidak teratur.",
+    "penyebab": "Gangguan listrik jantung, kafein, stres, penyakit jantung.",
+    "gejala": [
+      "Berdebar",
+      "Pusing",
+      "Mudah lelah"
+    ],
+    "komplikasi": "Sinkop, gagal jantung."
+  },
+  "tanda_vital": {
+    "tekanan_darah": "118/76 mmHg",
+    "suhu": "36.6 C",
+    "nadi": "105 x/menit",
+    "berat_badan": "70 kg",
+    "tinggi_badan": "172 cm",
+    "gula_darah": "101 mg/dL"
+  },
+  "tindakan": "EKG, Holter monitoring 24 jam",
+  "resep": [],
+  "catatan_dokter": "Hindari kafein & olahraga berat sementara.",
+  "status": "Dalam Pemantauan"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "user_id": 2,
+    "nama": "dr. Sarah Wijaya, Sp.PD",
+    "spesialisasi": "Penyakit Dalam",
+    "no_str": "STR-2020-001",
+    "jadwal": "Senin-Kamis 08.00-14.00",
+    "ruangan": "Poli Penyakit Dalam - Lt.2"
+  },
+  {
+    "id": 2,
+    "user_id": 3,
+    "nama": "dr. Budi Santoso, Sp.JP",
+    "spesialisasi": "Jantung dan Pembuluh Darah",
+    "no_str": "STR-2019-002",
+    "jadwal": "Senin-Jumat 09.00-15.00",
+    "ruangan": "Poli Jantung - Lt.2"
+  },
+  {
+    "id": 3,
+    "user_id": 4,
+    "nama": "dr. Maya Putri, Sp.A",
+    "spesialisasi": "Anak",
+    "no_str": "STR-2021-003",
+    "jadwal": "Selasa-Sabtu 08.00-13.00",
+    "ruangan": "Poli Anak - Lt.1"
+  }
+]

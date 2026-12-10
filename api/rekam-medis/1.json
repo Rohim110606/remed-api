@@ -1,0 +1,43 @@
+{
+  "id": 1,
+  "pasien_id": 1,
+  "dokter_id": 1,
+  "nama_pasien": "Abdur Rohim",
+  "nama_dokter": "dr. Sarah Wijaya, Sp.PD",
+  "tanggal_kunjungan": "2026-11-10",
+  "keluhan": "Sering haus, sering buang air kecil, mudah lelah sejak 2 bulan",
+  "diagnosa": "Diabetes Melitus Tipe 2",
+  "kode_icd10": "E11",
+  "penyakit": {
+    "nama": "Diabetes Melitus Tipe 2",
+    "kategori": "Metabolik / Endokrin",
+    "deskripsi": "Kondisi kronis ketika tubuh tidak dapat menggunakan insulin secara efektif sehingga kadar gula darah meningkat.",
+    "penyebab": "Resistensi insulin, pola makan tinggi gula, kurang aktivitas fisik, faktor genetik.",
+    "gejala": [
+      "Sering haus",
+      "Sering buang air kecil",
+      "Mudah lelah",
+      "Berat badan turun tanpa sebab"
+    ],
+    "komplikasi": "Kerusakan ginjal, gangguan penglihatan, penyakit jantung bila tidak terkontrol."
+  },
+  "tanda_vital": {
+    "tekanan_darah": "130/85 mmHg",
+    "suhu": "36.7 C",
+    "nadi": "82 x/menit",
+    "berat_badan": "78 kg",
+    "tinggi_badan": "170 cm",
+    "gula_darah": "214 mg/dL"
+  },
+  "tindakan": "Pemeriksaan gula darah puasa & HbA1c, edukasi diet rendah gula",
+  "resep": [
+    {
+      "nama_obat": "Metformin 500 mg",
+      "dosis": "2x1",
+      "aturan": "Sesudah makan",
+      "jumlah": "60 tablet"
+    }
+  ],
+  "catatan_dokter": "Kontrol 1 bulan lagi, pantau gula darah mandiri 2x seminggu.",
+  "status": "Selesai"
+}
