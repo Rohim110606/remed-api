@@ -51,12 +51,15 @@ npm start
 
 Di Flutter, ganti saja `baseUrl` di `RemedService` ke URL Cara A / B / C di atas.
 
-## Akun Dummy (untuk login simulasi / Firebase Auth nanti)
+## Akun Awal
+Data dimulai kosong: tidak ada akun dokter/pasien dummy dan tidak
+ada rekam medis contoh. Hanya dua akun awal:
 | Role | Email | Password |
 |---|---|---|
 | Admin | admin@remed.id | admin123 |
-| Dokter | sarah@remed.id / budi@remed.id / maya@remed.id | dokter123 |
-| Pasien | rohim@pasien.id (dan siti/andi/dewi/rizki@pasien.id) | pasien123 |
+| Admin Apoteker | apoteker@remed.id | apoteker123 |
+Dokter didaftarkan admin di aplikasi; pasien mendaftar sendiri
+lalu login.
 
 ## Hak Akses
 - **Admin:** kelola user, dokter, pasien, semua rekam medis (CRUD penuh)
