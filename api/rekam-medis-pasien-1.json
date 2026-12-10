@@ -40,7 +40,10 @@
       }
     ],
     "catatan_dokter": "Kontrol 1 bulan lagi, pantau gula darah mandiri 2x seminggu.",
-    "status": "Selesai"
+    "status": "Selesai",
+    "no_rm": "RM-2026-001",
+    "status_resep": "Menunggu",
+    "spesialisasi_dokter": "Penyakit Dalam"
   },
   {
     "id": 2,
@@ -82,7 +85,10 @@
       }
     ],
     "catatan_dokter": "Kurangi garam, olahraga 30 menit/hari.",
-    "status": "Selesai"
+    "status": "Selesai",
+    "no_rm": "RM-2026-001",
+    "status_resep": "Menunggu",
+    "spesialisasi_dokter": "Jantung dan Pembuluh Darah"
   },
   {
     "id": 8,
@@ -123,6 +129,9 @@
       }
     ],
     "catatan_dokter": "Teruskan terapi, kontrol 1 bulan lagi.",
-    "status": "Selesai"
+    "status": "Selesai",
+    "no_rm": "RM-2026-001",
+    "status_resep": "Menunggu",
+    "spesialisasi_dokter": "Penyakit Dalam"
   }
 ]

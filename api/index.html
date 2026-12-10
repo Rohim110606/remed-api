@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REMED API — Daftar Endpoint</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#1f2937}
+h1{color:#0f766e} code{background:#f1f5f9;padding:2px 6px;border-radius:6px}
+li{margin:8px 0} a{color:#0f766e;text-decoration:none} a:hover{text-decoration:underline}
+.note{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:8px;padding:12px 16px}
+</style>
+</head>
+<body>
+<h1>REMED API</h1>
+<p class="note">Ini halaman indeks folder <code>/api</code>. API-nya berupa file JSON — klik salah satu endpoint di bawah. Alamat folder saja memang tidak berisi data, datanya ada di file-file ini.</p>
+<h2>Endpoint</h2>
+<ul>
+<li><a href="users.json">users.json</a> — semua user (admin, dokter, pasien)</li>
+<li><a href="dokter.json">dokter.json</a> — daftar dokter</li>
+<li><a href="pasien.json">pasien.json</a> — daftar pasien</li>
+<li><a href="rekam-medis.json">rekam-medis.json</a> — semua rekam medis</li>
+<li><a href="rekam-medis/1.json">rekam-medis/1.json</a> — detail rekam medis id 1 (ganti angka 1–8)</li>
+<li><a href="rekam-medis-pasien-1.json">rekam-medis-pasien-1.json</a> — riwayat pasien id 1 (ganti angka 1–5)</li>
+<li><a href="../db.json">../db.json</a> — semua data sekaligus (untuk json-server)</li>
+</ul>
+<h2>Base URL untuk Flutter</h2>
+<p><code>https://rohim110606.github.io/remed-api/api</code></p>
+</body>
+</html>

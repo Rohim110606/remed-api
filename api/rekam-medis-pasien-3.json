@@ -32,6 +32,9 @@
     "tindakan": "EKG, Holter monitoring 24 jam",
     "resep": [],
     "catatan_dokter": "Hindari kafein & olahraga berat sementara.",
-    "status": "Dalam Pemantauan"
+    "status": "Dalam Pemantauan",
+    "no_rm": "RM-2026-003",
+    "status_resep": "Selesai",
+    "spesialisasi_dokter": "Jantung dan Pembuluh Darah"
   }
 ]

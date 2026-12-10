@@ -38,5 +38,8 @@
     }
   ],
   "catatan_dokter": "Selalu bawa inhaler, hindari pemicu.",
-  "status": "Selesai"
+  "status": "Selesai",
+  "no_rm": "RM-2026-004",
+  "status_resep": "Menunggu",
+  "spesialisasi_dokter": "Anak"
 }

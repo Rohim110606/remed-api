@@ -18,7 +18,8 @@
       "role": "dokter",
       "foto": "https://i.pravatar.cc/150?img=47",
       "telepon": "081200000002",
-      "created_at": "2026-01-05T08:00:00Z"
+      "created_at": "2026-01-05T08:00:00Z",
+      "spesialisasi": "Penyakit Dalam"
     },
     {
       "id": 3,
@@ -28,7 +29,8 @@
       "role": "dokter",
       "foto": "https://i.pravatar.cc/150?img=13",
       "telepon": "081200000003",
-      "created_at": "2026-01-05T08:00:00Z"
+      "created_at": "2026-01-05T08:00:00Z",
+      "spesialisasi": "Jantung dan Pembuluh Darah"
     },
     {
       "id": 4,
@@ -38,7 +40,8 @@
       "role": "dokter",
       "foto": "https://i.pravatar.cc/150?img=32",
       "telepon": "081200000004",
-      "created_at": "2026-01-05T08:00:00Z"
+      "created_at": "2026-01-05T08:00:00Z",
+      "spesialisasi": "Anak"
     },
     {
       "id": 5,
@@ -89,6 +92,16 @@
       "foto": "https://i.pravatar.cc/150?img=68",
       "telepon": "081234567894",
       "created_at": "2026-01-06T08:00:00Z"
+    },
+    {
+      "id": 10,
+      "nama": "Apt. Nadia Prameswari, S.Farm.",
+      "email": "apoteker@remed.id",
+      "password": "apoteker123",
+      "role": "apoteker",
+      "foto": "https://i.pravatar.cc/150?img=49",
+      "telepon": "081200000010",
+      "created_at": "2026-01-05T08:00:00Z"
     }
   ],
   "dokter": [
@@ -234,7 +247,10 @@
         }
       ],
       "catatan_dokter": "Kontrol 1 bulan lagi, pantau gula darah mandiri 2x seminggu.",
-      "status": "Selesai"
+      "status": "Selesai",
+      "no_rm": "RM-2026-001",
+      "status_resep": "Menunggu",
+      "spesialisasi_dokter": "Penyakit Dalam"
     },
     {
       "id": 2,
@@ -276,7 +292,10 @@
         }
       ],
       "catatan_dokter": "Kurangi garam, olahraga 30 menit/hari.",
-      "status": "Selesai"
+      "status": "Selesai",
+      "no_rm": "RM-2026-001",
+      "status_resep": "Menunggu",
+      "spesialisasi_dokter": "Jantung dan Pembuluh Darah"
     },
     {
       "id": 3,
@@ -318,7 +337,10 @@
         }
       ],
       "catatan_dokter": "Istirahat cukup, banyak minum air hangat.",
-      "status": "Selesai"
+      "status": "Selesai",
+      "no_rm": "RM-2026-002",
+      "status_resep": "Menunggu",
+      "spesialisasi_dokter": "Penyakit Dalam"
     },
     {
       "id": 4,
@@ -353,7 +375,10 @@
       "tindakan": "EKG, Holter monitoring 24 jam",
       "resep": [],
       "catatan_dokter": "Hindari kafein & olahraga berat sementara.",
-      "status": "Dalam Pemantauan"
+      "status": "Dalam Pemantauan",
+      "no_rm": "RM-2026-003",
+      "status_resep": "Selesai",
+      "spesialisasi_dokter": "Jantung dan Pembuluh Darah"
     },
     {
       "id": 5,
@@ -395,7 +420,10 @@
         }
       ],
       "catatan_dokter": "Selalu bawa inhaler, hindari pemicu.",
-      "status": "Selesai"
+      "status": "Selesai",
+      "no_rm": "RM-2026-004",
+      "status_resep": "Menunggu",
+      "spesialisasi_dokter": "Anak"
     },
     {
       "id": 6,
@@ -437,7 +465,10 @@
         }
       ],
       "catatan_dokter": "Makan teratur porsi kecil, hindari pedas & kopi.",
-      "status": "Selesai"
+      "status": "Selesai",
+      "no_rm": "RM-2026-005",
+      "status_resep": "Menunggu",
+      "spesialisasi_dokter": "Penyakit Dalam"
     },
     {
       "id": 7,
@@ -471,7 +502,10 @@
       "tindakan": "HbA1c, konseling gizi",
       "resep": [],
       "catatan_dokter": "Diet & olahraga, cek ulang 3 bulan.",
-      "status": "Selesai"
+      "status": "Selesai",
+      "no_rm": "RM-2026-002",
+      "status_resep": "Selesai",
+      "spesialisasi_dokter": "Penyakit Dalam"
     },
     {
       "id": 8,
@@ -512,7 +546,10 @@
         }
       ],
       "catatan_dokter": "Teruskan terapi, kontrol 1 bulan lagi.",
-      "status": "Selesai"
+      "status": "Selesai",
+      "no_rm": "RM-2026-001",
+      "status_resep": "Menunggu",
+      "spesialisasi_dokter": "Penyakit Dalam"
     }
   ]
 }

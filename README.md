@@ -13,7 +13,7 @@ semua komunikasi server ada di satu class service (`RemedService`), model punya
 Aktifkan: repo Settings → Pages → Branch `main` / root → Save.
 Base URL:
 ```
-https://<username-github>.github.io/remed-api/api
+https://rohim110606.github.io/remed-api/api
 ```
 Contoh:
 | Method | URL | Isi |
@@ -25,12 +25,12 @@ Contoh:
 | GET | `/rekam-medis/1.json` | Detail rekam medis id=1 (detail penyakit pasien) |
 | GET | `/rekam-medis-pasien-1.json` | Riwayat milik pasien id=1 saja |
 
-URL lengkap contoh: `https://<username-github>.github.io/remed-api/api/rekam-medis.json`
+URL lengkap contoh: `https://rohim110606.github.io/remed-api/api/rekam-medis.json`
 
 ### Cara B — Raw GitHub (tanpa Pages)
 ```
-https://raw.githubusercontent.com/<username-github>/remed-api/main/db.json
-https://raw.githubusercontent.com/<username-github>/remed-api/main/api/rekam-medis.json
+https://raw.githubusercontent.com/rohim110606/remed-api/main/db.json
+https://raw.githubusercontent.com/rohim110606/remed-api/main/api/rekam-medis.json
 ```
 
 ### Cara C — json-server (CRUD penuh: GET/POST/PUT/DELETE, untuk Admin & Dokter)

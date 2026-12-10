@@ -39,7 +39,10 @@
       }
     ],
     "catatan_dokter": "Istirahat cukup, banyak minum air hangat.",
-    "status": "Selesai"
+    "status": "Selesai",
+    "no_rm": "RM-2026-002",
+    "status_resep": "Menunggu",
+    "spesialisasi_dokter": "Penyakit Dalam"
   },
   {
     "id": 7,
@@ -73,6 +76,9 @@
     "tindakan": "HbA1c, konseling gizi",
     "resep": [],
     "catatan_dokter": "Diet & olahraga, cek ulang 3 bulan.",
-    "status": "Selesai"
+    "status": "Selesai",
+    "no_rm": "RM-2026-002",
+    "status_resep": "Selesai",
+    "spesialisasi_dokter": "Penyakit Dalam"
   }
 ]

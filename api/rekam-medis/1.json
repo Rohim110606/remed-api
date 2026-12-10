@@ -39,5 +39,8 @@
     }
   ],
   "catatan_dokter": "Kontrol 1 bulan lagi, pantau gula darah mandiri 2x seminggu.",
-  "status": "Selesai"
+  "status": "Selesai",
+  "no_rm": "RM-2026-001",
+  "status_resep": "Menunggu",
+  "spesialisasi_dokter": "Penyakit Dalam"
 }
