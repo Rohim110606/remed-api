@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "nama": "Paracetamol 500 mg",
+    "satuan": "tablet",
+    "stok": 120,
+    "stok_minimum": 20,
+    "tanggal_kedaluwarsa": "",
+    "keterangan": ""
+  },
+  {
+    "id": 2,
+    "nama": "Metformin 500 mg",
+    "satuan": "tablet",
+    "stok": 80,
+    "stok_minimum": 20,
+    "tanggal_kedaluwarsa": "",
+    "keterangan": ""
+  },
+  {
+    "id": 3,
+    "nama": "Amlodipine 5 mg",
+    "satuan": "tablet",
+    "stok": 15,
+    "stok_minimum": 20,
+    "tanggal_kedaluwarsa": "",
+    "keterangan": ""
+  },
+  {
+    "id": 4,
+    "nama": "Amoxicillin 500 mg",
+    "satuan": "kapsul",
+    "stok": 60,
+    "stok_minimum": 20,
+    "tanggal_kedaluwarsa": "",
+    "keterangan": ""
+  },
+  {
+    "id": 5,
+    "nama": "Omeprazole 20 mg",
+    "satuan": "kapsul",
+    "stok": 45,
+    "stok_minimum": 10,
+    "tanggal_kedaluwarsa": "",
+    "keterangan": ""
+  }
+]

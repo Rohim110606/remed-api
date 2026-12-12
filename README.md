@@ -1,73 +1,59 @@
-# REMED API — Aplikasi Riwayat Rekam Medis
+# REMED API — Aplikasi Riwayat Rekam Medis (Lima Akun)
 
-Mock REST API untuk aplikasi Flutter **REMED (Riwayat Rekam Medis)**.
-Dibuat mengikuti pola **Modul Praktikum 8 (HTTP Request & Integrasi API)**:
-semua komunikasi server ada di satu class service (`RemedService`), model punya
-`fromJson()` / `toJson()`, widget hanya membaca lewat Provider + FutureBuilder.
+Mock REST API untuk aplikasi Flutter **REMED 3015** dengan lima akun:
+Admin, Dokter, Perawat, Apoteker, dan Pasien. Mengikuti pola Modul
+Praktikum 8: semua komunikasi server ada di satu class service
+(`RemedService`), model punya `fromJson()` / `toJson()`.
 
-> Data ini data dummy untuk praktikum, bukan data pasien asli.
+> Data ini data awal praktikum, bukan data pasien asli. Daftar
+> dokter, perawat, pasien, dan rekam medis dimulai kosong; admin
+> yang mendaftarkannya dari aplikasi. Poli, ruangan, dan stok obat
+> awal sudah diisi sebagai data referensi.
 
-## 2 Cara Pakai (pilih salah satu)
+## Cara Pakai
 
-### Cara A — GitHub Pages (statis, GET saja, paling mudah untuk Flutter GET)
-Aktifkan: repo Settings → Pages → Branch `main` / root → Save.
+### Raw GitHub (yang dipakai aplikasi)
+
 Base URL:
+
 ```
-https://rohim110606.github.io/remed-api/api
+https://raw.githubusercontent.com/rohim110606/remed-api/main/api
 ```
-Contoh:
+
 | Method | URL | Isi |
 |---|---|---|
-| GET | `/users.json` | Semua user (admin/dokter/pasien) |
+| GET | `/users.json` | Akun lima peran + status aktif/nonaktif |
 | GET | `/dokter.json` | Daftar dokter |
-| GET | `/pasien.json` | Daftar pasien |
-| GET | `/rekam-medis.json` | Semua rekam medis |
-| GET | `/rekam-medis/1.json` | Detail rekam medis id=1 (detail penyakit pasien) |
-| GET | `/rekam-medis-pasien-1.json` | Riwayat milik pasien id=1 saja |
+| GET | `/perawat.json` | Daftar perawat |
+| GET | `/pasien.json` | Daftar pasien (status, poli, penanggung, jadwal kontrol, rawat inap) |
+| GET | `/rekam-medis.json` | Rekam medis (diagnosis, resep, koreksi diagnosis, rencana, konsultasi, lab, tindak lanjut, verifikasi dan penyerahan obat) |
+| GET | `/poli.json` | Data poli |
+| GET | `/ruangan.json` | Data ruangan |
+| GET | `/jadwal-dokter.json` | Jadwal dokter |
+| GET | `/obat.json` | Persediaan/stok obat apoteker |
+| GET | `/catatan-keperawatan.json` | Tanda vital dan catatan perawat |
+| GET | `/laboratorium.json` | Permintaan dan hasil laboratorium |
+| GET | `/notifikasi.json` | Notifikasi pemeriksaan pasien |
 
-URL lengkap contoh: `https://rohim110606.github.io/remed-api/api/rekam-medis.json`
+Riwayat per pasien dan detail rekam medis disaring aplikasi dari
+`rekam-medis.json`; file per pasien/per rekam sudah tidak dipakai.
 
-### Cara B — Raw GitHub (tanpa Pages)
-```
-https://raw.githubusercontent.com/rohim110606/remed-api/main/db.json
-https://raw.githubusercontent.com/rohim110606/remed-api/main/api/rekam-medis.json
-```
+### json-server (CRUD penuh lokal)
 
-### Cara C — json-server (CRUD penuh: GET/POST/PUT/DELETE, untuk Admin & Dokter)
 ```bash
 npm install
 npm start
 # http://localhost:3000
 ```
-| Method | Endpoint | Role |
-|---|---|---|
-| GET | `/users` `/dokter` `/pasien` `/rekam_medis` | admin, dokter |
-| GET | `/rekam_medis?pasien_id=1` | pasien (miliknya sendiri), dokter, admin |
-| GET | `/rekam_medis/1` | detail penyakit |
-| POST | `/rekam_medis` | dokter, admin |
-| PUT | `/rekam_medis/1` | dokter, admin |
-| DELETE | `/rekam_medis/1` | admin |
-| POST | `/pasien` `/dokter` `/users` | admin |
 
-Di Flutter, ganti saja `baseUrl` di `RemedService` ke URL Cara A / B / C di atas.
+Endpoint mengikuti kunci `db.json`: `/users`, `/dokter`, `/perawat`,
+`/pasien`, `/poli`, `/ruangan`, `/jadwal_dokter`, `/obat`,
+`/catatan_keperawatan`, `/laboratorium`, `/notifikasi`,
+`/rekam_medis`.
 
 ## Akun Awal
-Data dimulai kosong: tidak ada akun dokter/pasien dummy dan tidak
-ada rekam medis contoh. Hanya dua akun awal:
-| Role | Email | Password |
-|---|---|---|
-| Admin | admin@remed.id | admin123 |
-| Admin Apoteker | apoteker@remed.id | apoteker123 |
-Dokter didaftarkan admin di aplikasi; pasien mendaftar sendiri
-lalu login.
 
-## Hak Akses
-- **Admin:** kelola user, dokter, pasien, semua rekam medis (CRUD penuh)
-- **Dokter:** lihat pasien, buat & ubah rekam medis, isi diagnosa/resep/tindakan
-- **Pasien:** HANYA lihat riwayat & detail penyakit miliknya sendiri (read-only, tidak bisa edit/hapus)
-
-## Struktur Data
-Lihat `db.json`. Koleksi: `users`, `dokter`, `pasien`, `rekam_medis`.
-Setiap `rekam_medis` berisi objek `penyakit` (nama, kategori, deskripsi, penyebab,
-gejala, komplikasi), `tanda_vital`, dan `resep[]` — inilah yang ditampilkan di
-halaman Detail Rekam Medis pasien.
+Hanya admin dan apoteker tetap yang sudah ada. Dokter, perawat, dan
+pasien dibuat admin dari aplikasi (Firebase Authentication +
+password sementara), jadi tidak ada akun dummy tenaga medis/pasien
+di API ini.

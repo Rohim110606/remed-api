@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nama": "Poli Umum",
+    "keterangan": ""
+  },
+  {
+    "id": 2,
+    "nama": "Poli Penyakit Dalam",
+    "keterangan": ""
+  },
+  {
+    "id": 3,
+    "nama": "Poli Anak",
+    "keterangan": ""
+  },
+  {
+    "id": 4,
+    "nama": "Poli Jantung",
+    "keterangan": ""
+  },
+  {
+    "id": 5,
+    "nama": "Poli Bedah",
+    "keterangan": ""
+  },
+  {
+    "id": 6,
+    "nama": "Poli Kandungan",
+    "keterangan": ""
+  }
+]

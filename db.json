@@ -8,7 +8,10 @@
       "role": "admin",
       "foto": "https://i.pravatar.cc/150?img=12",
       "telepon": "081200000001",
-      "created_at": "2026-01-05T08:00:00Z"
+      "created_at": "2026-01-05T08:00:00Z",
+      "spesialisasi": "",
+      "unit": "",
+      "status": "Aktif"
     },
     {
       "id": 10,
@@ -18,10 +21,123 @@
       "role": "apoteker",
       "foto": "https://i.pravatar.cc/150?img=49",
       "telepon": "081200000010",
-      "created_at": "2026-01-05T08:00:00Z"
+      "created_at": "2026-01-05T08:00:00Z",
+      "spesialisasi": "",
+      "unit": "",
+      "status": "Aktif"
     }
   ],
   "dokter": [],
+  "perawat": [],
   "pasien": [],
+  "poli": [
+    {
+      "id": 1,
+      "nama": "Poli Umum",
+      "keterangan": ""
+    },
+    {
+      "id": 2,
+      "nama": "Poli Penyakit Dalam",
+      "keterangan": ""
+    },
+    {
+      "id": 3,
+      "nama": "Poli Anak",
+      "keterangan": ""
+    },
+    {
+      "id": 4,
+      "nama": "Poli Jantung",
+      "keterangan": ""
+    },
+    {
+      "id": 5,
+      "nama": "Poli Bedah",
+      "keterangan": ""
+    },
+    {
+      "id": 6,
+      "nama": "Poli Kandungan",
+      "keterangan": ""
+    }
+  ],
+  "ruangan": [
+    {
+      "id": 1,
+      "nama": "Ruang Periksa 1",
+      "poli": "Poli Umum",
+      "kapasitas": ""
+    },
+    {
+      "id": 2,
+      "nama": "Ruang Periksa 2",
+      "poli": "Poli Penyakit Dalam",
+      "kapasitas": ""
+    },
+    {
+      "id": 3,
+      "nama": "Ruang Rawat A",
+      "poli": "",
+      "kapasitas": "6 tempat tidur"
+    },
+    {
+      "id": 4,
+      "nama": "Ruang Rawat B",
+      "poli": "",
+      "kapasitas": "6 tempat tidur"
+    }
+  ],
+  "jadwal_dokter": [],
+  "obat": [
+    {
+      "id": 1,
+      "nama": "Paracetamol 500 mg",
+      "satuan": "tablet",
+      "stok": 120,
+      "stok_minimum": 20,
+      "tanggal_kedaluwarsa": "",
+      "keterangan": ""
+    },
+    {
+      "id": 2,
+      "nama": "Metformin 500 mg",
+      "satuan": "tablet",
+      "stok": 80,
+      "stok_minimum": 20,
+      "tanggal_kedaluwarsa": "",
+      "keterangan": ""
+    },
+    {
+      "id": 3,
+      "nama": "Amlodipine 5 mg",
+      "satuan": "tablet",
+      "stok": 15,
+      "stok_minimum": 20,
+      "tanggal_kedaluwarsa": "",
+      "keterangan": ""
+    },
+    {
+      "id": 4,
+      "nama": "Amoxicillin 500 mg",
+      "satuan": "kapsul",
+      "stok": 60,
+      "stok_minimum": 20,
+      "tanggal_kedaluwarsa": "",
+      "keterangan": ""
+    },
+    {
+      "id": 5,
+      "nama": "Omeprazole 20 mg",
+      "satuan": "kapsul",
+      "stok": 45,
+      "stok_minimum": 10,
+      "tanggal_kedaluwarsa": "",
+      "keterangan": ""
+    }
+  ],
+  "catatan_keperawatan": [],
+  "laboratorium": [],
+  "notifikasi": [],
   "rekam_medis": []
 }

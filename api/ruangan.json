@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nama": "Ruang Periksa 1",
+    "poli": "Poli Umum",
+    "kapasitas": ""
+  },
+  {
+    "id": 2,
+    "nama": "Ruang Periksa 2",
+    "poli": "Poli Penyakit Dalam",
+    "kapasitas": ""
+  },
+  {
+    "id": 3,
+    "nama": "Ruang Rawat A",
+    "poli": "",
+    "kapasitas": "6 tempat tidur"
+  },
+  {
+    "id": 4,
+    "nama": "Ruang Rawat B",
+    "poli": "",
+    "kapasitas": "6 tempat tidur"
+  }
+]
